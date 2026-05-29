@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agri-ZKP Research Platform</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 42rem;
+        margin: 4rem auto;
+        padding: 0 1.5rem;
+        color: #0f172a;
+        line-height: 1.6;
+      }
+      code {
+        background: #f1f5f9;
+        padding: 0.15rem 0.4rem;
+        border-radius: 4px;
+      }
+      a {
+        color: #2563eb;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Agri-ZKP Research Platform</h1>
+    <p id="status">Starting application…</p>
+    <noscript>
+      <p>JavaScript is required. Start the dev server with <code>cd frontend && npm run dev</code>.</p>
+    </noscript>
+    <script>
+      (function () {
+        var devUrl = "http://localhost:5173";
+        var apiUrl = "http://localhost:4000";
+        if (location.protocol === "file:") {
+          document.getElementById("status").innerHTML =
+            'This file cannot run standalone. Start the app:<br><br>' +
+            '1. <code>cd backend && npm run dev</code><br>' +
+            '2. <code>cd frontend && npm run dev</code><br><br>' +
+            'Opening dev UI at <a href="' + devUrl + '">' + devUrl + "</a>…";
+          window.location.replace(devUrl);
+          return;
+        }
+        fetch(apiUrl + "/health")
+          .then(function () {
+            window.location.replace(apiUrl);
+          })
+          .catch(function () {
+            window.location.replace(devUrl);
+          });
+      })();
+    </script>
+  </body>
+</html>

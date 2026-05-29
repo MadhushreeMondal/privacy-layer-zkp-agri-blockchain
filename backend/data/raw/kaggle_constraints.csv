@@ -1,0 +1,4 @@
+crop,pesticide_limit,temp_min,temp_max,required_inventory
+potato,5,2,8,900
+wheat,4,5,14,1200
+rice,6,8,16,1400

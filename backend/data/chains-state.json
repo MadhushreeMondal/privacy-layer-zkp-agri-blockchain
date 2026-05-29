@@ -1,0 +1,5 @@
+{
+  "farmerChain": { "name": "Farmer Chain", "networkId": 1337, "blocks": [] },
+  "marketChain": { "name": "Market Chain", "networkId": 1338, "blocks": [] },
+  "crossChainProofs": []
+}

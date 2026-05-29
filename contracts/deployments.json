@@ -1,0 +1,5 @@
+{
+  "network": "not-deployed",
+  "registryAddress": null,
+  "message": "Run npm run deploy in the contracts folder after compiling"
+}

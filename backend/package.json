@@ -1,0 +1,26 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "setup-zkp": "node scripts/setup-zkp.js",
+    "ingest-data": "node scripts/ingest-datasets.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "axios": "^1.15.2",
+    "circomlib": "^2.0.5",
+    "cors": "^2.8.6",
+    "csv-parse": "^6.2.1",
+    "express": "^4.21.2",
+    "kaggle": "^0.0.1",
+    "snarkjs": "^0.7.6"
+  }
+}

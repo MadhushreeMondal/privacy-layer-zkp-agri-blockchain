@@ -1,0 +1,25 @@
+{
+  "targetCrops": ["potato", "wheat", "rice"],
+  "defaults": {
+    "pesticide_limit": 5,
+    "required_inventory": 1000,
+    "temp_min": 2,
+    "temp_max": 12
+  },
+  "faostat": {
+    "enabled": true,
+    "csvUrl": "",
+    "localFallbackFile": "faostat_yield.csv"
+  },
+  "agmarknet": {
+    "enabled": true,
+    "csvUrl": "",
+    "localFallbackFile": "agmarknet_prices.csv"
+  },
+  "kaggle": {
+    "enabled": true,
+    "dataset": "",
+    "file": "",
+    "localFallbackFile": "kaggle_constraints.csv"
+  }
+}

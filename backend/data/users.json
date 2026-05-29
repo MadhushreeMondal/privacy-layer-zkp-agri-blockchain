@@ -1,0 +1,30 @@
+[
+  {
+    "id": "u-farmer",
+    "username": "farmer",
+    "password": "farmer123",
+    "role": "farmer",
+    "name": "Green Valley Farms"
+  },
+  {
+    "id": "u-distributor",
+    "username": "distributor",
+    "password": "dist123",
+    "role": "distributor",
+    "name": "AgriLink Distribution"
+  },
+  {
+    "id": "u-retailer",
+    "username": "retailer",
+    "password": "retail123",
+    "role": "retailer",
+    "name": "FreshMart Retail"
+  },
+  {
+    "id": "u-regulator",
+    "username": "regulator",
+    "password": "reg123",
+    "role": "regulator",
+    "name": "Food Safety Authority"
+  }
+]

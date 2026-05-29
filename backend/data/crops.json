@@ -1,0 +1,29 @@
+{
+  "potato": {
+    "min_price": 18,
+    "max_price": 22,
+    "min_yield": 2100,
+    "pesticide_limit": 5,
+    "temp_min": 2,
+    "temp_max": 8,
+    "required_inventory": 900
+  },
+  "wheat": {
+    "min_price": 21,
+    "max_price": 25,
+    "min_yield": 1700,
+    "pesticide_limit": 4,
+    "temp_min": 5,
+    "temp_max": 14,
+    "required_inventory": 1200
+  },
+  "rice": {
+    "min_price": 23,
+    "max_price": 27,
+    "min_yield": 2200,
+    "pesticide_limit": 6,
+    "temp_min": 8,
+    "temp_max": 16,
+    "required_inventory": 1400
+  }
+}
